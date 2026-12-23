@@ -18,6 +18,25 @@ We follow the standard 12-class task so that our results can be compared with pu
 - **`silence`**: no speech
 - **`unknown`**: any other word in the dataset
 
+## Setup
+
+```bash
+pip install -r requirements.txt
+```
+
+Download and extract the two archives into a `data/` folder next to the repository (or set the `KWS_DATA_DIR` environment variable):
+
+```bash
+mkdir -p ../data && cd ../data
+curl -LO http://download.tensorflow.org/data/speech_commands_v0.02.tar.gz
+curl -LO http://download.tensorflow.org/data/speech_commands_test_set_v0.02.tar.gz
+mkdir speech_commands_v0.02 speech_commands_test_set_v0.02
+tar -xzf speech_commands_v0.02.tar.gz -C speech_commands_v0.02
+tar -xzf speech_commands_test_set_v0.02.tar.gz -C speech_commands_test_set_v0.02
+```
+
+Then check that everything works with `python test_data.py`. The shared split list `splits.csv` is already in the repository; `make_splits.py` rebuilds it identically. Shared formats are described in [CONTRAT.md](CONTRAT.md).
+
 ## Methods
 
 | Model | Input | Role |

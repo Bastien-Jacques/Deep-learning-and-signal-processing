@@ -1,0 +1,13 @@
+# environnement
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# données et fichiers lourds (régénérables)
+data/
+cache/
+checkpoints/
+preds/
+*.tar.gz
