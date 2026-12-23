@@ -70,4 +70,6 @@ Les figures se tracent uniquement depuis ce fichier.
 
 - Le test officiel ne sert qu'une fois, à la fin.
 - 3 graines par modèle final, résultats en moyenne ± écart-type.
-- Une branche par personne, fusion dans `main` au moins tous les deux jours.
+- On travaille tous les deux sur `main` : `git pull --rebase` avant chaque `git push`.
+- Un notebook de travail par personne (`explo_quentin.ipynb`, `explo_bastien.ipynb`) pour éviter les conflits dans les `.ipynb`.
+- On prévient l'autre avant de modifier un fichier du contrat (`config.py`, `common.py`, `make_splits.py`, `splits.csv`).
